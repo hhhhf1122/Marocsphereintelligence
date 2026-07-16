@@ -1,0 +1,131 @@
+{
+  "nav": {
+    "studio": "工作室",
+    "expertises": "专业服务",
+    "methode": "方法论",
+    "contact": "联系我们",
+    "cta": "取得联系"
+  },
+  "hero": {
+    "badge": "人工智能 · 数字化咨询 · 卓越绩效",
+    "overline": "马拉喀什战略与科技咨询工作室",
+    "titleLine1": "更具影响力的",
+    "titleLine2": "数字化呈现。",
+    "typingPrefix": "聚焦",
+    "description": "我们设计的战略将信息系统、数字化转型、数据、人工智能和数字营销汇聚在同一方向：价值。",
+    "cta1": "查看专业服务",
+    "cta2": "探讨项目合作",
+    "panelLabel": "品牌标识",
+    "panelMetric": "AI · DATA · DIGITAL",
+    "panelDescription": "极简的艺术方向、卓越的执行力和专为转型中的品牌、组织和机构打造的管理体系。",
+    "panelLine1": "战略清晰度",
+    "panelLine2": "体验设计",
+    "panelLine3": "可衡量的执行"
+  },
+  "studio": {
+    "label": "工作室",
+    "title": "视觉极简。商业影响力。高端体验。",
+    "point1Title": "快速阅读",
+    "point1Desc": "一个旨在几秒内被理解的界面，没有冗余信息。",
+    "point2Title": "精准动效",
+    "point2Desc": "有用、精致的过渡效果，绝不以牺牲内容为代价进行装饰。",
+    "point3Title": "即刻可信度",
+    "point3Desc": "简洁、高端的视觉语言，适合咨询定位。"
+  },
+  "expertises": {
+    "label": "专业服务",
+    "title": "围绕转型构建的服务生态系统。",
+    "description": "每项专业服务可单独激活或组合使用，以实现增长、现代化和运营效率。",
+    "all": "全部",
+    "services": {
+      "1": {
+        "title": "人工智能",
+        "description": "自动化、决策模型和以绩效为导向的AI应用场景。"
+      },
+      "2": {
+        "title": "数据分析",
+        "description": "数据结构化、可视化和商业解读。"
+      },
+      "3": {
+        "title": "高级技术解决方案",
+        "description": "设计稳健、可扩展和可管理的数字生态系统。"
+      },
+      "4": {
+        "title": "数字化转型",
+        "description": "流程、工具和路径的现代化，加速执行。"
+      },
+      "5": {
+        "title": "信息系统咨询",
+        "description": "信息系统对齐、架构规划和业务流程治理。"
+      },
+      "6": {
+        "title": "数字营销",
+        "description": "高影响力的数字战略、获客、内容和管理。"
+      },
+      "7": {
+        "title": "品牌激活",
+        "description": "旨在产生关注、参与和偏好的激活方案。"
+      },
+      "8": {
+        "title": "商业外包",
+        "description": "一线支持、商业执行和运营扩展。"
+      },
+      "9": {
+        "title": "商品陈列",
+        "description": "优化的零售存在、购物者洞察和卓越实施。"
+      },
+      "10": {
+        "title": "旅行零售",
+        "description": "在出行区域的高端体验和可见性策略。"
+      },
+      "11": {
+        "title": "影响力与社交",
+        "description": "内容输出、精准影响力和品牌放大。"
+      },
+      "12": {
+        "title": "互联商务",
+        "description": "连接线上线下路径，优化转化流程。"
+      }
+    }
+  },
+  "stats": {
+    "label": "数据",
+    "title": "增强信任的指标。",
+    "items": {
+      "0": { "label": "已完成项目", "note": "战略、数字化及运营" },
+      "1": { "label": "服务行业", "note": "涵盖不同商业挑战" },
+      "2": { "label": "客户满意度", "note": "执行与管理透明度" },
+      "3": { "label": "全天候服务", "note": "跟进、协调与迭代" }
+    }
+  },
+  "method": {
+    "label": "方法论",
+    "title": "更优雅的执行始于更合理的架构。",
+    "description": "我们优先考虑可读性、节奏、层次结构，然后是技术。结果：更流畅、更可信、更高效的长期体验。",
+    "step1Title": "规划",
+    "step1Desc": "明确目标、流程、优先级和摩擦点。",
+    "step2Title": "设计",
+    "step2Desc": "创建一个更好地组织信息并激发信任的界面。",
+    "step3Title": "部署",
+    "step3Desc": "将技术、内容和动效整合到高性能的逻辑中。"
+  },
+  "contact": {
+    "label": "联系我们",
+    "title": "让我们探讨一条更清晰、更大胆、执行更出色的数字化道路。",
+    "description": "适用于项目规划、改版、咨询任务或持续战略支持。",
+    "formName": "姓名",
+    "formCompany": "公司",
+    "formEmail": "邮箱",
+    "formPhone": "电话",
+    "formMessage": "请简要描述您的需求",
+    "formSubmit": "提交请求"
+  },
+  "typingTexts": [
+    "人工智能",
+    "数字化转型",
+    "数字营销",
+    "数据分析",
+    "信息系统咨询"
+  ],
+  "whatsapp": "您好！我有一个令人兴奋的项目想要与 MarocSphere Intelligence - LLC 合作实现。让我们联系一下，讨论如何携手合作！"
+}

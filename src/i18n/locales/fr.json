@@ -1,0 +1,131 @@
+{
+  "nav": {
+    "studio": "Studio",
+    "expertises": "Expertises",
+    "methode": "Méthode",
+    "contact": "Contact",
+    "cta": "Prendre contact"
+  },
+  "hero": {
+    "badge": "Intelligence artificielle · conseil digital · performance",
+    "overline": "Studio de conseil stratégique et technologique à Marrakech",
+    "titleLine1": "Une présence digitale",
+    "titleLine2": "plus claire, plus intelligente, plus désirable.",
+    "typingPrefix": "Focus",
+    "description": "Nous concevons des stratégies où systèmes d'information, transformation digitale, data, intelligence artificielle et marketing numérique travaillent dans une même direction : la valeur.",
+    "cta1": "Voir les expertises",
+    "cta2": "Échanger sur un projet",
+    "panelLabel": "SIGNATURE",
+    "panelMetric": "AI · DATA · DIGITAL",
+    "panelDescription": "Une direction artistique minimale, une exécution premium et un pilotage conçu pour les marques, organisations et structures en transition.",
+    "panelLine1": "Clarté stratégique",
+    "panelLine2": "Design d'expérience",
+    "panelLine3": "Exécution mesurable"
+  },
+  "studio": {
+    "label": "STUDIO",
+    "title": "Minimalisme visuel. Impact métier. Expérience haut de gamme.",
+    "point1Title": "Lecture rapide",
+    "point1Desc": "Une interface pensée pour être comprise en quelques secondes, sans surcharge.",
+    "point2Title": "Mouvement maîtrisé",
+    "point2Desc": "Des transitions utiles, raffinées et jamais décoratives au détriment du contenu.",
+    "point3Title": "Crédibilité immédiate",
+    "point3Desc": "Un langage visuel sobre, premium et adapté à un positionnement conseil."
+  },
+  "expertises": {
+    "label": "EXPERTISES",
+    "title": "Un écosystème de services structuré autour de la transformation.",
+    "description": "Chaque expertise peut être activée seule ou combinée dans une logique de croissance, modernisation et efficacité opérationnelle.",
+    "all": "Tout",
+    "services": {
+      "1": {
+        "title": "Intelligence Artificielle",
+        "description": "Automatisation, modèles décisionnels et cas d'usage IA orientés performance."
+      },
+      "2": {
+        "title": "Analyse de Données",
+        "description": "Structuration, visualisation et lecture business de la donnée."
+      },
+      "3": {
+        "title": "Solutions Technologiques Avancées",
+        "description": "Conception d'écosystèmes digitaux robustes, évolutifs et pilotables."
+      },
+      "4": {
+        "title": "Transformation Digitale",
+        "description": "Modernisation des processus, outils et parcours pour accélérer l'exécution."
+      },
+      "5": {
+        "title": "Conseil en Systèmes d'Information",
+        "description": "Alignement SI, cadrage d'architecture et gouvernance des flux métiers."
+      },
+      "6": {
+        "title": "Marketing Numérique",
+        "description": "Stratégies digitales à fort impact, acquisition, contenu et pilotage."
+      },
+      "7": {
+        "title": "Brand Activation",
+        "description": "Dispositifs d'activation pensés pour générer attention, engagement et préférence."
+      },
+      "8": {
+        "title": "Externalisation Commerciale",
+        "description": "Renfort terrain, exécution commerciale et montée en puissance opérationnelle."
+      },
+      "9": {
+        "title": "Merchandising",
+        "description": "Présence retail optimisée, lecture shopper et excellence d'implantation."
+      },
+      "10": {
+        "title": "Travel Retail",
+        "description": "Expériences premium et stratégie de visibilité dans les zones de mobilité."
+      },
+      "11": {
+        "title": "Influence & Social",
+        "description": "Présence éditoriale, influence ciblée et amplification de la marque."
+      },
+      "12": {
+        "title": "Connected Commerce",
+        "description": "Connexion des parcours physiques et digitaux pour fluidifier la conversion."
+      }
+    }
+  },
+  "stats": {
+    "label": "CHIFFRES",
+    "title": "Des indicateurs qui renforcent la confiance.",
+    "items": {
+      "0": { "label": "missions livrées", "note": "stratégiques, digitales et opérationnelles" },
+      "1": { "label": "secteurs accompagnés", "note": "avec des enjeux business distincts" },
+      "2": { "label": "satisfaction client", "note": "sur l'exécution et la clarté du pilotage" },
+      "3": { "label": "disponibilité", "note": "pour le suivi, la coordination et l'itération" }
+    }
+  },
+  "method": {
+    "label": "MÉTHODE",
+    "title": "Une exécution plus élégante commence par une structure plus juste.",
+    "description": "Nous priorisons la lisibilité, le rythme, la hiérarchie, puis la technologie. Le résultat : des expériences plus fluides, plus crédibles et plus efficaces dans le temps.",
+    "step1Title": "Cadrer",
+    "step1Desc": "Clarifier les objectifs, les flux, les priorités et les points de friction.",
+    "step2Title": "Designer",
+    "step2Desc": "Créer une interface qui hiérarchise mieux l'information et inspire confiance.",
+    "step3Title": "Déployer",
+    "step3Desc": "Assembler technologie, contenu et motion dans une logique performante."
+  },
+  "contact": {
+    "label": "CONTACT",
+    "title": "Parlons d'une trajectoire digitale plus nette, plus ambitieuse et mieux exécutée.",
+    "description": "Pour un cadrage, une refonte, une mission de conseil ou un accompagnement stratégique continu.",
+    "formName": "Nom",
+    "formCompany": "Entreprise",
+    "formEmail": "Email",
+    "formPhone": "Téléphone",
+    "formMessage": "Décrivez brièvement votre besoin",
+    "formSubmit": "Envoyer la demande"
+  },
+  "typingTexts": [
+    "Intelligence Artificielle",
+    "Transformation Digitale",
+    "Marketing Numérique",
+    "Analyse de Données",
+    "Conseil en Systèmes d'Information"
+  ],
+  "whatsapp": "Bonjour ! J'ai un projet passionnant en tête et j'aimerais collaborer avec MarocSphere Intelligence - LLC pour le concrétiser. Contactons-nous pour discuter de la façon dont nous pouvons travailler ensemble !"
+}

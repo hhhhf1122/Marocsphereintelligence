@@ -1,0 +1,131 @@
+{
+  "nav": {
+    "studio": "Studio",
+    "expertises": "Expertises",
+    "methode": "Methode",
+    "contact": "Contact",
+    "cta": "Neem contact op"
+  },
+  "hero": {
+    "badge": "Kunstmatige intelligentie · digitaal advies · prestaties",
+    "overline": "Strategisch en technologisch adviesbureau in Marrakech",
+    "titleLine1": "Een digitale aanwezigheid",
+    "titleLine2": "duidelijker, slimmer, aantrekkelijker.",
+    "typingPrefix": "Focus",
+    "description": "We ontwerpen strategieën waar informatiesystemen, digitale transformatie, data, kunstmatige intelligentie en digitale marketing in één richting werken: waarde.",
+    "cta1": "Bekijk expertises",
+    "cta2": "Praat over een project",
+    "panelLabel": "SIGNATUUR",
+    "panelMetric": "AI · DATA · DIGITAL",
+    "panelDescription": "Een minimale artistieke richting, premium uitvoering en sturing ontworpen voor merken, organisaties en structuren in transitie.",
+    "panelLine1": "Strategische helderheid",
+    "panelLine2": "Ervaringsontwerp",
+    "panelLine3": "Meetbare uitvoering"
+  },
+  "studio": {
+    "label": "STUDIO",
+    "title": "Visueel minimalisme. Bedrijfsimpact. Premium ervaring.",
+    "point1Title": "Snelle leesbaarheid",
+    "point1Desc": "Een interface die in seconden begrepen wordt, zonder overbelasting.",
+    "point2Title": "Beheerde beweging",
+    "point2Desc": "Nuttige, verfijnde overgangen die nooit decoratief zijn ten koste van de inhoud.",
+    "point3Title": "Onmiddellijke geloofwaardigheid",
+    "point3Desc": "Een sobere, premium visuele taal geschikt voor een adviespositionering."
+  },
+  "expertises": {
+    "label": "EXPERTISES",
+    "title": "Een ecosysteem van diensten gestructureerd rond transformatie.",
+    "description": "Elke expertise kan alleen of gecombineerd worden geactiveerd in een logica van groei, modernisering en operationele efficiëntie.",
+    "all": "Alle",
+    "services": {
+      "1": {
+        "title": "Kunstmatige Intelligentie",
+        "description": "Automatisering, beslismodellen en prestatiegerichte AI-usecases."
+      },
+      "2": {
+        "title": "Data-analyse",
+        "description": "Datastructurering, visualisatie en businessinterpretatie."
+      },
+      "3": {
+        "title": "Geavanceerde Technologische Oplossingen",
+        "description": "Ontwerp van robuuste, schaalbare en bestuurbare digitale ecosystemen."
+      },
+      "4": {
+        "title": "Digitale Transformatie",
+        "description": "Modernisering van processen, tools en reizen om uitvoering te versnellen."
+      },
+      "5": {
+        "title": "Informatiesysteem Advies",
+        "description": "IS-alignment, architectuurkadering en bedrijfsflow governance."
+      },
+      "6": {
+        "title": "Digitale Marketing",
+        "description": "Hoog-impact digitale strategieën, acquisitie, content en beheer."
+      },
+      "7": {
+        "title": "Brand Activation",
+        "description": "Activatie-apparaten ontworpen om aandacht, betrokkenheid en voorkeur te genereren."
+      },
+      "8": {
+        "title": "Commerciële Outsourcing",
+        "description": "Terugversterking, commerciële uitvoering en operationele schaling."
+      },
+      "9": {
+        "title": "Merchandising",
+        "description": "Geoptimaliseerde retailaanwezigheid, shopper-inzicht en implementatie-excellentie."
+      },
+      "10": {
+        "title": "Travel Retail",
+        "description": "Premium ervaringen en zichtbaarheidsstrategie in mobiliteitszones."
+      },
+      "11": {
+        "title": "Influence & Social",
+        "description": "Redactionele aanwezigheid, gerichte invloed en merkversterking."
+      },
+      "12": {
+        "title": "Connected Commerce",
+        "description": "Het verbinden van fysieke en digitale reizen om conversie te stroomlijnen."
+      }
+    }
+  },
+  "stats": {
+    "label": "CIJFERS",
+    "title": "Indicatoren die het vertrouwen versterken.",
+    "items": {
+      "0": { "label": "missies opgeleverd", "note": "strategisch, digitaal en operationeel" },
+      "1": { "label": "sectoren bediend", "note": "met verschillende bedrijfsuitdagingen" },
+      "2": { "label": "klanttevredenheid", "note": "bij uitvoering en sturingshelderheid" },
+      "3": { "label": "beschikbaarheid", "note": "voor opvolging, coördinatie en iteratie" }
+    }
+  },
+  "method": {
+    "label": "METHODE",
+    "title": "Elegantere uitvoering begint met een rechtvaardigere structuur.",
+    "description": "We geven prioriteit aan leesbaarheid, ritme, hiërarchie, dan technologie. Het resultaat: soepelere, geloofwaardigere en effectievere ervaringen in de tijd.",
+    "step1Title": "Kaderen",
+    "step1Desc": "Verduidelijken van doelen, stromen, prioriteiten en wrijvingspunten.",
+    "step2Title": "Ontwerpen",
+    "step2Desc": "Een interface maken die informatie beter prioriteert en vertrouwen inspireert.",
+    "step3Title": "Implementeren",
+    "step3Desc": "Technologie, content en motion samenbrengen in een prestatiegerichte logica."
+  },
+  "contact": {
+    "label": "CONTACT",
+    "title": "Laten we praten over een digitale koers die scherper, ambitieuzer en beter uitgevoerd is.",
+    "description": "Voor kadering, redesign, adviesopdrachten of doorlopende strategische ondersteuning.",
+    "formName": "Naam",
+    "formCompany": "Bedrijf",
+    "formEmail": "E-mail",
+    "formPhone": "Telefoon",
+    "formMessage": "Beschrijf uw behoefte kort",
+    "formSubmit": "Verzoek versturen"
+  },
+  "typingTexts": [
+    "Kunstmatige Intelligentie",
+    "Digitale Transformatie",
+    "Digitale Marketing",
+    "Data-analyse",
+    "Informatiesysteem Advies"
+  ],
+  "whatsapp": "Hallo! Ik heb een spannend project in gedachten en zou graag willen samenwerken met MarocSphere Intelligence - LLC om het tot leven te brengen. Laten we in contact komen en bespreken hoe we samen kunnen werken!"
+}

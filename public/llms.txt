@@ -1,0 +1,21 @@
+# MarocSphere Intelligent - LLC
+
+> Artificial intelligence · digital consulting · performance.
+> Strategic and technological consulting studio based in Marrakech, Morocco. We design bespoke technology solutions: AI, Data, Digital, Marketing.
+
+## Services
+
+- AI & Data: Artificial intelligence integration, data analysis, machine learning
+- Digital: Web & mobile development, bespoke applications, information systems
+- Marketing: Digital strategy, SEO, branding, advertising campaigns
+
+## Contact
+
+- Website: https://intellegence.marocsphere.com
+- Email: contact@marocsphere.com
+- Phone: +212633328771
+- Location: Marrakech, Morocco
+
+## Supported Languages
+
+English, Français, Nederlands, Deutsch, Español, Português, 中文, 粵語

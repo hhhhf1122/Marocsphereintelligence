@@ -1,0 +1,272 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+/* ─── Root Variables ─── */
+:root {
+  --cyan: #00d4ff;
+  --blue-deep: #0a1628;
+  --blue-mid: #0f2444;
+  --blue-accent: #1a3a6b;
+  --ms-cyan: #00c8e8;
+  --ms-navy: #0d2654;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: #05101f;
+  color: #fff;
+  overflow-x: hidden;
+}
+
+/* ─── Scrollbar ─── */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: #05101f; }
+::-webkit-scrollbar-thumb { background: #00c8e8; border-radius: 3px; }
+
+/* ─── Particle canvas ─── */
+#particle-canvas {
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* ─── Noise overlay ─── */
+.noise-overlay {
+  position: fixed;
+  inset: 0;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.03'/%3E%3C/svg%3E");
+  pointer-events: none;
+  z-index: 1;
+  opacity: 0.4;
+}
+
+/* ─── Glow Effects ─── */
+.glow-cyan {
+  box-shadow: 0 0 30px rgba(0, 200, 232, 0.4), 0 0 60px rgba(0, 200, 232, 0.15);
+}
+.glow-text {
+  text-shadow: 0 0 40px rgba(0, 200, 232, 0.6);
+}
+
+/* ─── Gradient Text ─── */
+.gradient-text {
+  background: linear-gradient(135deg, #00c8e8 0%, #0066cc 50%, #00c8e8 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  background-size: 200% 200%;
+  animation: gradientShift 4s ease infinite;
+}
+
+@keyframes gradientShift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* ─── Grid Lines Background ─── */
+.grid-bg {
+  background-image:
+    linear-gradient(rgba(0, 200, 232, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0, 200, 232, 0.05) 1px, transparent 1px);
+  background-size: 80px 80px;
+}
+
+/* ─── Animated Border ─── */
+.animated-border {
+  position: relative;
+}
+.animated-border::before {
+  content: '';
+  position: absolute;
+  inset: -1px;
+  border-radius: inherit;
+  background: linear-gradient(90deg, #00c8e8, #0066cc, #00c8e8);
+  background-size: 200% 100%;
+  animation: borderFlow 3s linear infinite;
+  z-index: -1;
+  padding: 1px;
+}
+@keyframes borderFlow {
+  0% { background-position: 0% 0%; }
+  100% { background-position: 200% 0%; }
+}
+
+/* ─── Floating animation ─── */
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-20px); }
+}
+.float-anim {
+  animation: float 6s ease-in-out infinite;
+}
+
+/* ─── Pulse ring ─── */
+@keyframes pulseRing {
+  0% { transform: scale(0.8); opacity: 0.8; }
+  100% { transform: scale(2); opacity: 0; }
+}
+.pulse-ring {
+  animation: pulseRing 2s ease-out infinite;
+}
+
+/* ─── Scan line ─── */
+@keyframes scanLine {
+  0% { transform: translateY(-100%); }
+  100% { transform: translateY(100vh); }
+}
+.scan-line {
+  animation: scanLine 8s linear infinite;
+}
+
+/* ─── Service card hover ─── */
+.service-card {
+  transition: all 0.4s cubic-bezier(0.23, 1, 0.32, 1);
+}
+.service-card:hover {
+  transform: translateY(-8px) scale(1.02);
+}
+
+/* ─── Typewriter cursor ─── */
+.cursor-blink::after {
+  content: '|';
+  animation: blink 1s step-end infinite;
+  color: #00c8e8;
+  margin-left: 2px;
+}
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}
+
+/* ─── Stat counter ─── */
+.stat-card {
+  background: linear-gradient(135deg, rgba(0, 200, 232, 0.08) 0%, rgba(0, 100, 200, 0.05) 100%);
+  border: 1px solid rgba(0, 200, 232, 0.2);
+  backdrop-filter: blur(10px);
+}
+
+/* ─── Marquee ─── */
+@keyframes marquee {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+.marquee-inner {
+  animation: marquee 20s linear infinite;
+}
+.marquee-inner:hover {
+  animation-play-state: paused;
+}
+
+/* ─── Orbit ─── */
+@keyframes orbit {
+  0% { transform: rotate(0deg) translateX(120px) rotate(0deg); }
+  100% { transform: rotate(360deg) translateX(120px) rotate(-360deg); }
+}
+.orbit-1 { animation: orbit 8s linear infinite; }
+.orbit-2 { animation: orbit 12s linear infinite reverse; }
+.orbit-3 { animation: orbit 6s linear infinite; animation-delay: -2s; }
+
+/* ─── Background orbs ─── */
+.orb {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(80px);
+  pointer-events: none;
+}
+.orb-1 {
+  width: 600px; height: 600px;
+  background: radial-gradient(circle, rgba(0,200,232,0.12) 0%, transparent 70%);
+  top: -200px; left: -200px;
+}
+.orb-2 {
+  width: 500px; height: 500px;
+  background: radial-gradient(circle, rgba(0,100,200,0.15) 0%, transparent 70%);
+  bottom: -100px; right: -100px;
+}
+.orb-3 {
+  width: 400px; height: 400px;
+  background: radial-gradient(circle, rgba(0,200,232,0.08) 0%, transparent 70%);
+  top: 50%; left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+/* ─── Nav glassmorphism ─── */
+.nav-glass {
+  background: rgba(5, 16, 31, 0.85);
+  backdrop-filter: blur(20px);
+  border-bottom: 1px solid rgba(0, 200, 232, 0.15);
+}
+
+/* ─── Card glass ─── */
+.card-glass {
+  background: rgba(255,255,255,0.03);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(0, 200, 232, 0.15);
+}
+
+/* ─── Hero typing ─── */
+@keyframes typing {
+  from { width: 0; }
+  to { width: 100%; }
+}
+
+/* ─── Counter animation ─── */
+@keyframes countUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ─── Diagonal stripes ─── */
+.stripe-bg {
+  background: repeating-linear-gradient(
+    -45deg,
+    rgba(0, 200, 232, 0.03),
+    rgba(0, 200, 232, 0.03) 1px,
+    transparent 1px,
+    transparent 20px
+  );
+}
+
+/* ─── Button hover effect ─── */
+.btn-primary {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(135deg, #00c8e8, #0066cc);
+  transition: all 0.3s ease;
+}
+.btn-primary::after {
+  content: '';
+  position: absolute;
+  top: 50%; left: 50%;
+  width: 0; height: 0;
+  background: rgba(255,255,255,0.2);
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  transition: width 0.6s ease, height 0.6s ease;
+}
+.btn-primary:hover::after {
+  width: 300px;
+  height: 300px;
+}
+
+/* ─── Logo sphere SVG animation ─── */
+.sphere-node {
+  animation: nodeGlow 3s ease-in-out infinite;
+}
+@keyframes nodeGlow {
+  0%, 100% { opacity: 0.4; r: 2; }
+  50% { opacity: 1; r: 3; }
+}

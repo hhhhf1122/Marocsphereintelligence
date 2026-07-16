@@ -1,0 +1,131 @@
+{
+  "nav": {
+    "studio": "工作室",
+    "expertises": "專業服務",
+    "methode": "方法論",
+    "contact": "聯絡我哋",
+    "cta": "聯絡我哋"
+  },
+  "hero": {
+    "badge": "人工智能 · 數碼化諮詢 · 卓越績效",
+    "overline": "馬拉喀什戰略與科技諮詢工作室",
+    "titleLine1": "更具影響力嘅",
+    "titleLine2": "數碼呈現。",
+    "typingPrefix": "聚焦",
+    "description": "我哋設計嘅戰略將資訊系統、數碼化轉型、數據、人工智能同數碼營銷匯聚喺同一方向：價值。",
+    "cta1": "睇吓專業服務",
+    "cta2": "傾吓個項目",
+    "panelLabel": "品牌標識",
+    "panelMetric": "AI · DATA · DIGITAL",
+    "panelDescription": "極簡嘅藝術方向、卓越嘅執行力同專為轉型中嘅品牌、組織同機構打造嘅管理體系。",
+    "panelLine1": "戰略清晰度",
+    "panelLine2": "體驗設計",
+    "panelLine3": "可以量度嘅執行"
+  },
+  "studio": {
+    "label": "工作室",
+    "title": "視覺極簡。商業影響力。高端體驗。",
+    "point1Title": "快速閱讀",
+    "point1Desc": "一個旨在幾秒鐘內被理解嘅介面，冇多餘資訊。",
+    "point2Title": "精準動效",
+    "point2Desc": "有用、精緻嘅過渡效果，絕不以犧牲內容為代價進行裝飾。",
+    "point3Title": "即刻可信度",
+    "point3Desc": "簡潔、高端嘅視覺語言，適合諮詢定位。"
+  },
+  "expertises": {
+    "label": "專業服務",
+    "title": "圍繞轉型構建嘅服務生態系統。",
+    "description": "每項專業服務可以單獨啟用或者組合使用，以實現增長、現代化同運營效率。",
+    "all": "全部",
+    "services": {
+      "1": {
+        "title": "人工智能",
+        "description": "自動化、決策模型同以績效為導向嘅AI應用場景。"
+      },
+      "2": {
+        "title": "數據分析",
+        "description": "數據結構化、可視化同商業解讀。"
+      },
+      "3": {
+        "title": "高級科技解決方案",
+        "description": "設計穩健、可擴展同可管理嘅數碼生態系統。"
+      },
+      "4": {
+        "title": "數碼化轉型",
+        "description": "流程、工具同路徑嘅現代化，加速執行。"
+      },
+      "5": {
+        "title": "資訊系統諮詢",
+        "description": "資訊系統對齊、架構規劃同業務流程治理。"
+      },
+      "6": {
+        "title": "數碼營銷",
+        "description": "高影響力嘅數碼戰略、獲客、內容同管理。"
+      },
+      "7": {
+        "title": "品牌激活",
+        "description": "旨在產生關注、參與同偏好嘅激活方案。"
+      },
+      "8": {
+        "title": "商業外包",
+        "description": "一線支持、商業執行同運營擴展。"
+      },
+      "9": {
+        "title": "商品陳列",
+        "description": "優化嘅零售存在、購物者洞察同卓越實施。"
+      },
+      "10": {
+        "title": "旅行零售",
+        "description": "喺出行區域嘅高端體驗同可見性策略。"
+      },
+      "11": {
+        "title": "影響力同社交",
+        "description": "內容輸出、精準影響力同品牌放大。"
+      },
+      "12": {
+        "title": "互聯商務",
+        "description": "連接線上線下路徑，優化轉化流程。"
+      }
+    }
+  },
+  "stats": {
+    "label": "數據",
+    "title": "增強信任嘅指標。",
+    "items": {
+      "0": { "label": "已完成項目", "note": "戰略、數碼化同運營" },
+      "1": { "label": "服務行業", "note": "涵蓋唔同商業挑戰" },
+      "2": { "label": "客戶滿意度", "note": "執行同管理透明度" },
+      "3": { "label": "全天候服務", "note": "跟進、協調同迭代" }
+    }
+  },
+  "method": {
+    "label": "方法論",
+    "title": "更優雅嘅執行始於更合理嘅架構。",
+    "description": "我哋優先考慮可讀性、節奏、層次結構，然後係技術。結果：更流暢、更可信、更高效嘅長期體驗。",
+    "step1Title": "規劃",
+    "step1Desc": "明確目標、流程、優先級同摩擦點。",
+    "step2Title": "設計",
+    "step2Desc": "創建一個更好地組織資訊同激發信任嘅介面。",
+    "step3Title": "部署",
+    "step3Desc": "將技術、內容同動效整合到高性能嘅邏輯中。"
+  },
+  "contact": {
+    "label": "聯絡我哋",
+    "title": "等我哋傾吓一條更清晰、更大膽、執行更出色嘅數碼道路。",
+    "description": "適用於項目規劃、改版、諮詢任務或者持續戰略支持。",
+    "formName": "姓名",
+    "formCompany": "公司",
+    "formEmail": "電郵",
+    "formPhone": "電話",
+    "formMessage": "請簡要描述你嘅需求",
+    "formSubmit": "提交請求"
+  },
+  "typingTexts": [
+    "人工智能",
+    "數碼化轉型",
+    "數碼營銷",
+    "數據分析",
+    "資訊系統諮詢"
+  ],
+  "whatsapp": "您好！我有一個令人興奮嘅項目想同 MarocSphere Intelligence - LLC 合作實現。等我地傾吓點樣一齊合作啦！"
+}

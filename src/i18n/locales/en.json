@@ -1,0 +1,131 @@
+{
+  "nav": {
+    "studio": "Studio",
+    "expertises": "Expertises",
+    "methode": "Method",
+    "contact": "Contact",
+    "cta": "Get in touch"
+  },
+  "hero": {
+    "badge": "Artificial intelligence · digital consulting · performance",
+    "overline": "Strategic and technology consulting studio in Marrakech",
+    "titleLine1": "A digital presence",
+    "titleLine2": "clearer, smarter, more desirable.",
+    "typingPrefix": "Focus",
+    "description": "We design strategies where information systems, digital transformation, data, artificial intelligence, and digital marketing work in a single direction: value.",
+    "cta1": "View expertises",
+    "cta2": "Discuss a project",
+    "panelLabel": "SIGNATURE",
+    "panelMetric": "AI · DATA · DIGITAL",
+    "panelDescription": "A minimal artistic direction, premium execution, and steering designed for brands, organizations, and structures in transition.",
+    "panelLine1": "Strategic clarity",
+    "panelLine2": "Experience design",
+    "panelLine3": "Measurable execution"
+  },
+  "studio": {
+    "label": "STUDIO",
+    "title": "Visual minimalism. Business impact. Premium experience.",
+    "point1Title": "Quick reading",
+    "point1Desc": "An interface designed to be understood in seconds, without overload.",
+    "point2Title": "Controlled movement",
+    "point2Desc": "Useful, refined transitions that are never decorative at the expense of content.",
+    "point3Title": "Instant credibility",
+    "point3Desc": "A sober, premium visual language adapted to a consulting positioning."
+  },
+  "expertises": {
+    "label": "EXPERTISES",
+    "title": "An ecosystem of services structured around transformation.",
+    "description": "Each expertise can be activated alone or combined in a logic of growth, modernization, and operational efficiency.",
+    "all": "All",
+    "services": {
+      "1": {
+        "title": "Artificial Intelligence",
+        "description": "Automation, decision models, and performance-oriented AI use cases."
+      },
+      "2": {
+        "title": "Data Analytics",
+        "description": "Data structuring, visualization, and business interpretation."
+      },
+      "3": {
+        "title": "Advanced Technological Solutions",
+        "description": "Design of robust, scalable, and manageable digital ecosystems."
+      },
+      "4": {
+        "title": "Digital Transformation",
+        "description": "Modernization of processes, tools, and journeys to accelerate execution."
+      },
+      "5": {
+        "title": "Information Systems Consulting",
+        "description": "IS alignment, architecture framing, and business flow governance."
+      },
+      "6": {
+        "title": "Digital Marketing",
+        "description": "High-impact digital strategies, acquisition, content, and management."
+      },
+      "7": {
+        "title": "Brand Activation",
+        "description": "Activation devices designed to generate attention, engagement, and preference."
+      },
+      "8": {
+        "title": "Commercial Outsourcing",
+        "description": "Field reinforcement, commercial execution, and operational scaling."
+      },
+      "9": {
+        "title": "Merchandising",
+        "description": "Optimized retail presence, shopper insight, and implementation excellence."
+      },
+      "10": {
+        "title": "Travel Retail",
+        "description": "Premium experiences and visibility strategy in mobility zones."
+      },
+      "11": {
+        "title": "Influence & Social",
+        "description": "Editorial presence, targeted influence, and brand amplification."
+      },
+      "12": {
+        "title": "Connected Commerce",
+        "description": "Connecting physical and digital journeys to streamline conversion."
+      }
+    }
+  },
+  "stats": {
+    "label": "FIGURES",
+    "title": "Indicators that reinforce trust.",
+    "items": {
+      "0": { "label": "missions delivered", "note": "strategic, digital, and operational" },
+      "1": { "label": "sectors served", "note": "with distinct business challenges" },
+      "2": { "label": "client satisfaction", "note": "in execution and steering clarity" },
+      "3": { "label": "availability", "note": "for follow-up, coordination, and iteration" }
+    }
+  },
+  "method": {
+    "label": "METHOD",
+    "title": "A more elegant execution starts with a fairer structure.",
+    "description": "We prioritize readability, rhythm, hierarchy, then technology. The result: smoother, more credible, and more effective experiences over time.",
+    "step1Title": "Frame",
+    "step1Desc": "Clarify objectives, flows, priorities, and friction points.",
+    "step2Title": "Design",
+    "step2Desc": "Create an interface that better prioritizes information and inspires trust.",
+    "step3Title": "Deploy",
+    "step3Desc": "Assemble technology, content, and motion in a high-performance logic."
+  },
+  "contact": {
+    "label": "CONTACT",
+    "title": "Let's talk about a digital trajectory that's sharper, more ambitious, and better executed.",
+    "description": "For framing, redesign, consulting missions, or continuous strategic support.",
+    "formName": "Name",
+    "formCompany": "Company",
+    "formEmail": "Email",
+    "formPhone": "Phone",
+    "formMessage": "Briefly describe your needs",
+    "formSubmit": "Submit request"
+  },
+  "typingTexts": [
+    "Artificial Intelligence",
+    "Digital Transformation",
+    "Digital Marketing",
+    "Data Analytics",
+    "Information Systems Consulting"
+  ],
+  "whatsapp": "Hello! I have an exciting project in mind and would love to partner with MarocSphere Intelligence - LLC to bring it to life. Let's connect and discuss how we can work together!"
+}

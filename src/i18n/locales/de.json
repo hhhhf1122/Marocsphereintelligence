@@ -1,0 +1,131 @@
+{
+  "nav": {
+    "studio": "Studio",
+    "expertises": "Expertisen",
+    "methode": "Methode",
+    "contact": "Kontakt",
+    "cta": "Kontakt aufnehmen"
+  },
+  "hero": {
+    "badge": "Künstliche Intelligenz · digitale Beratung · Leistung",
+    "overline": "Strategisches und technologisches Beratungsstudio in Marrakesch",
+    "titleLine1": "Eine digitale Präsenz",
+    "titleLine2": "klarer, intelligenter, wünschenswerter.",
+    "typingPrefix": "Fokus",
+    "description": "Wir entwickeln Strategien, bei denen Informationssysteme, digitale Transformation, Daten, künstliche Intelligenz und digitales Marketing in eine Richtung arbeiten: Wert.",
+    "cta1": "Expertisen ansehen",
+    "cta2": "Über ein Projekt sprechen",
+    "panelLabel": "SIGNATUR",
+    "panelMetric": "AI · DATA · DIGITAL",
+    "panelDescription": "Eine minimale künstlerische Richtung, Premium-Ausführung und Steuerung, die für Marken, Organisationen und Strukturen im Übergang konzipiert ist.",
+    "panelLine1": "Strategische Klarheit",
+    "panelLine2": "Erlebnisgestaltung",
+    "panelLine3": "Messbare Umsetzung"
+  },
+  "studio": {
+    "label": "STUDIO",
+    "title": "Visueller Minimalismus. Geschäftsimpact. Premium-Erlebnis.",
+    "point1Title": "Schnelles Lesen",
+    "point1Desc": "Eine Oberfläche, die in Sekunden verstanden wird, ohne Überladung.",
+    "point2Title": "Kontrollierte Bewegung",
+    "point2Desc": "Nützliche, raffinierte Übergänge, die nie dekorativ auf Kosten des Inhalts sind.",
+    "point3Title": "Sofortige Glaubwürdigkeit",
+    "point3Desc": "Eine schlichte, Premium-Visuelsprache, die für eine Beratungspositionierung geeignet ist."
+  },
+  "expertises": {
+    "label": "EXPERTISEN",
+    "title": "Ein Ökosystem von Dienstleistungen, strukturiert rund um die Transformation.",
+    "description": "Jede Expertise kann einzeln oder kombiniert in einer Logik von Wachstum, Modernisierung und operativer Effizienz aktiviert werden.",
+    "all": "Alle",
+    "services": {
+      "1": {
+        "title": "Künstliche Intelligenz",
+        "description": "Automatisierung, Entscheidungsmodelle und leistungsorientierte KI-Anwendungsfälle."
+      },
+      "2": {
+        "title": "Datenanalyse",
+        "description": "Datenstrukturierung, Visualisierung und Geschäftsinterpretation."
+      },
+      "3": {
+        "title": "Fortschrittliche Technologische Lösungen",
+        "description": "Entwurf robuster, skalierbarer und steuerbarer digitaler Ökosysteme."
+      },
+      "4": {
+        "title": "Digitale Transformation",
+        "description": "Modernisierung von Prozessen, Tools und Reisen zur Beschleunigung der Umsetzung."
+      },
+      "5": {
+        "title": "Informationssystem-Beratung",
+        "description": "IS-Ausrichtung, Architekturrahmen und Geschäftsfluss-Governance."
+      },
+      "6": {
+        "title": "Digitales Marketing",
+        "description": "Hochwirkungsstrategien, Akquise, Content und Steuerung."
+      },
+      "7": {
+        "title": "Brand Activation",
+        "description": "Aktivierungsvorrichtungen, die Aufmerksamkeit, Engagement und Präferenz erzeugen."
+      },
+      "8": {
+        "title": "Kommerzielles Outsourcing",
+        "description": "Feldverstärkung, kommerzielle Umsetzung und operative Skalierung."
+      },
+      "9": {
+        "title": "Merchandising",
+        "description": "Optimierte Einzelhandelspräsenz, Shopper-Insight und Implementierungsexzellenz."
+      },
+      "10": {
+        "title": "Travel Retail",
+        "description": "Premium-Erlebnisse und Sichtbarkeitsstrategie in Mobilitätszonen."
+      },
+      "11": {
+        "title": "Influence & Social",
+        "description": "Redaktionelle Präsenz, gezielte Einflussnahme und Markenverstärkung."
+      },
+      "12": {
+        "title": "Connected Commerce",
+        "description": "Verbindung physischer und digitaler Reisen zur Optimierung der Konversion."
+      }
+    }
+  },
+  "stats": {
+    "label": "ZAHLEN",
+    "title": "Indikatoren, die das Vertrauen stärken.",
+    "items": {
+      "0": { "label": "Missionen geliefert", "note": "strategisch, digital und operativ" },
+      "1": { "label": "Branchen betreut", "note": "mit unterschiedlichen Geschäftsherausforderungen" },
+      "2": { "label": "Kundenzufriedenheit", "note": "bei Umsetzung und Steuerungsklarheit" },
+      "3": { "label": "Verfügbarkeit", "note": "für Nachverfolgung, Koordination und Iteration" }
+    }
+  },
+  "method": {
+    "label": "METHODE",
+    "title": "Eine elegantere Umsetzung beginnt mit einer gerechteren Struktur.",
+    "description": "Wir priorisieren Lesbarkeit, Rhythmus, Hierarchie und dann Technologie. Das Ergebnis: flüssigere, glaubwürdigere und effektivere Erlebnisse im Zeitverlauf.",
+    "step1Title": "Rahmen",
+    "step1Desc": "Ziele, Abläufe, Prioritäten und Reibungspunkte klären.",
+    "step2Title": "Gestalten",
+    "step2Desc": "Eine Oberfläche erstellen, die Information besser priorisiert und Vertrauen inspiriert.",
+    "step3Title": "Bereitstellen",
+    "step3Desc": "Technologie, Content und Motion in einer leistungsstarken Logik zusammenführen."
+  },
+  "contact": {
+    "label": "KONTAKT",
+    "title": "Lassen Sie uns über eine digitale Trajektorie sprechen, die schärfer, ehrgeiziger und besser umgesetzt ist.",
+    "description": "Für Rahmung, Redesign, Beratungsmissionen oder kontinuierliche strategische Unterstützung.",
+    "formName": "Name",
+    "formCompany": "Unternehmen",
+    "formEmail": "E-Mail",
+    "formPhone": "Telefon",
+    "formMessage": "Beschreiben Sie kurz Ihren Bedarf",
+    "formSubmit": "Anfrage absenden"
+  },
+  "typingTexts": [
+    "Künstliche Intelligenz",
+    "Digitale Transformation",
+    "Digitales Marketing",
+    "Datenanalyse",
+    "Informationssystem-Beratung"
+  ],
+  "whatsapp": "Hallo! Ich habe ein spannendes Projekt im Sinn und würde gerne mit MarocSphere Intelligence - LLC zusammenarbeiten, um es umzusetzen. Lassen Sie uns in Kontakt treten und besprechen, wie wir zusammenarbeiten können!"
+}

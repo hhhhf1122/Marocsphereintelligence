@@ -1,0 +1,131 @@
+{
+  "nav": {
+    "studio": "Studio",
+    "expertises": "Expertisas",
+    "methode": "Método",
+    "contact": "Contacto",
+    "cta": "Ponerse en contacto"
+  },
+  "hero": {
+    "badge": "Inteligencia artificial · consultoría digital · rendimiento",
+    "overline": "Estudio de consultoría estratégica y tecnológica en Marrakech",
+    "titleLine1": "Una presencia digital",
+    "titleLine2": "más clara, más inteligente, más deseable.",
+    "typingPrefix": "Enfoque",
+    "description": "Diseñamos estrategias donde los sistemas de información, la transformación digital, los datos, la inteligencia artificial y el marketing digital trabajan en una misma dirección: el valor.",
+    "cta1": "Ver expertisas",
+    "cta2": "Hablar de un proyecto",
+    "panelLabel": "FIRMA",
+    "panelMetric": "AI · DATA · DIGITAL",
+    "panelDescription": "Una dirección artística mínima, ejecución premium y gestión diseñada para marcas, organizaciones y estructuras en transición.",
+    "panelLine1": "Claridad estratégica",
+    "panelLine2": "Diseño de experiencia",
+    "panelLine3": "Ejecución medible"
+  },
+  "studio": {
+    "label": "STUDIO",
+    "title": "Minimalismo visual. Impacto empresarial. Experiencia premium.",
+    "point1Title": "Lectura rápida",
+    "point1Desc": "Una interfaz pensada para entenderse en segundos, sin sobrecarga.",
+    "point2Title": "Movimiento controlado",
+    "point2Desc": "Transiciones útiles, refinadas y nunca decorativas en detrimento del contenido.",
+    "point3Title": "Credibilidad inmediata",
+    "point3Desc": "Un lenguaje visual sobrio, premium y adaptado a un posicionamiento consultor."
+  },
+  "expertises": {
+    "label": "EXPERTISAS",
+    "title": "Un ecosistema de servicios estructurado en torno a la transformación.",
+    "description": "Cada expertisa puede activarse sola o combinarse en una lógica de crecimiento, modernización y eficiencia operativa.",
+    "all": "Todas",
+    "services": {
+      "1": {
+        "title": "Inteligencia Artificial",
+        "description": "Automatización, modelos de decisión y casos de uso de IA orientados al rendimiento."
+      },
+      "2": {
+        "title": "Análisis de Datos",
+        "description": "Estructuración, visualización e interpretación empresarial de los datos."
+      },
+      "3": {
+        "title": "Soluciones Tecnológicas Avanzadas",
+        "description": "Diseño de ecosistemas digitales robustos, escalables y gestionables."
+      },
+      "4": {
+        "title": "Transformación Digital",
+        "description": "Modernización de procesos, herramientas y recorridos para acelerar la ejecución."
+      },
+      "5": {
+        "title": "Consultoría en Sistemas de Información",
+        "description": "Alineación SI, encuadre de arquitectura y gobernanza de flujos de negocio."
+      },
+      "6": {
+        "title": "Marketing Digital",
+        "description": "Estrategias digitales de alto impacto, adquisición, contenido y gestión."
+      },
+      "7": {
+        "title": "Brand Activation",
+        "description": "Dispositivos de activación pensados para generar atención, compromiso y preferencia."
+      },
+      "8": {
+        "title": "Outsourcing Comercial",
+        "description": "Refuerzo de campo, ejecución comercial y escalado operativo."
+      },
+      "9": {
+        "title": "Merchandising",
+        "description": "Presencia retail optimizada, insight del shopper y excelencia de implantación."
+      },
+      "10": {
+        "title": "Travel Retail",
+        "description": "Experiencias premium y estrategia de visibilidad en zonas de movilidad."
+      },
+      "11": {
+        "title": "Influencia & Social",
+        "description": "Presencia editorial, influencia dirigida y amplificación de marca."
+      },
+      "12": {
+        "title": "Connected Commerce",
+        "description": "Conexión de recorridos físicos y digitales para agilizar la conversión."
+      }
+    }
+  },
+  "stats": {
+    "label": "CIFRAS",
+    "title": "Indicadores que refuerzan la confianza.",
+    "items": {
+      "0": { "label": "misiones entregadas", "note": "estratégicas, digitales y operativas" },
+      "1": { "label": "sectores atendidos", "note": "con desafíos empresariales distintos" },
+      "2": { "label": "satisfacción del cliente", "note": "en la ejecución y claridad de gestión" },
+      "3": { "label": "disponibilidad", "note": "para seguimiento, coordinación e iteración" }
+    }
+  },
+  "method": {
+    "label": "MÉTODO",
+    "title": "Una ejecución más elegante comienza con una estructura más justa.",
+    "description": "Priorizamos la legibilidad, el ritmo, la jerarquía y luego la tecnología. El resultado: experiencias más fluidas, más creíbles y más efectivas con el tiempo.",
+    "step1Title": "Encuadrar",
+    "step1Desc": "Clarificar objetivos, flujos, prioridades y puntos de fricción.",
+    "step2Title": "Diseñar",
+    "step2Desc": "Crear una interfaz que priorice mejor la información y inspire confianza.",
+    "step3Title": "Desplegar",
+    "step3Desc": "Ensamblar tecnología, contenido y movimiento en una lógica de alto rendimiento."
+  },
+  "contact": {
+    "label": "CONTACTO",
+    "title": "Hablemos de una trayectoria digital más neta, más ambiciosa y mejor ejecutada.",
+    "description": "Para encuadre, rediseño, misiones de consultoría o acompañamiento estratégico continuo.",
+    "formName": "Nombre",
+    "formCompany": "Empresa",
+    "formEmail": "Correo electrónico",
+    "formPhone": "Teléfono",
+    "formMessage": "Describa brevemente su necesidad",
+    "formSubmit": "Enviar solicitud"
+  },
+  "typingTexts": [
+    "Inteligencia Artificial",
+    "Transformación Digital",
+    "Marketing Digital",
+    "Análisis de Datos",
+    "Consultoría en Sistemas de Información"
+  ],
+  "whatsapp": "¡Hola! Tengo un proyecto emocionante en mente y me encantaría asociarme con MarocSphere Intelligence - LLC para hacerlo realidad. ¡Conectemos y hablemos sobre cómo podemos trabajar juntos!"
+}

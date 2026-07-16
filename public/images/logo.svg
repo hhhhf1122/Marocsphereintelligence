@@ -1,0 +1,46 @@
+<svg viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="sphereGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#00d4ff"/>
+      <stop offset="100%" style="stop-color:#0066ff"/>
+    </linearGradient>
+    <linearGradient id="textGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#00d4ff"/>
+      <stop offset="50%" style="stop-color:#0099ff"/>
+      <stop offset="100%" style="stop-color:#0066ff"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="2" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  
+  <!-- Outer ring -->
+  <circle cx="100" cy="100" r="70" stroke="url(#sphereGradient)" stroke-width="0.5" fill="none" opacity="0.3"/>
+  
+  <!-- Wireframe sphere lines -->
+  <ellipse cx="100" cy="100" rx="70" ry="25" stroke="url(#sphereGradient)" stroke-width="0.5" fill="none" opacity="0.4"/>
+  <ellipse cx="100" cy="100" rx="70" ry="25" stroke="url(#sphereGradient)" stroke-width="0.5" fill="none" opacity="0.4" transform="rotate(60 100 100)"/>
+  <ellipse cx="100" cy="100" rx="70" ry="25" stroke="url(#sphereGradient)" stroke-width="0.5" fill="none" opacity="0.4" transform="rotate(120 100 100)"/>
+  
+  <!-- Vertical lines -->
+  <ellipse cx="100" cy="100" rx="25" ry="70" stroke="url(#sphereGradient)" stroke-width="0.5" fill="none" opacity="0.3"/>
+  <ellipse cx="100" cy="100" rx="25" ry="70" stroke="url(#sphereGradient)" stroke-width="0.5" fill="none" opacity="0.3" transform="rotate(60 100 100)"/>
+  <ellipse cx="100" cy="100" rx="25" ry="70" stroke="url(#sphereGradient)" stroke-width="0.5" fill="none" opacity="0.3" transform="rotate(120 100 100)"/>
+  
+  <!-- Node points -->
+  <circle cx="100" cy="30" r="2" fill="url(#sphereGradient)" filter="url(#glow)"/>
+  <circle cx="100" cy="170" r="2" fill="url(#sphereGradient)" filter="url(#glow)"/>
+  <circle cx="30" cy="100" r="2" fill="url(#sphereGradient)" filter="url(#glow)"/>
+  <circle cx="170" cy="100" r="2" fill="url(#sphereGradient)" filter="url(#glow)"/>
+  <circle cx="50" cy="50" r="1.5" fill="url(#sphereGradient)" filter="url(#glow)"/>
+  <circle cx="150" cy="50" r="1.5" fill="url(#sphereGradient)" filter="url(#glow)"/>
+  <circle cx="50" cy="150" r="1.5" fill="url(#sphereGradient)" filter="url(#glow)"/>
+  <circle cx="150" cy="150" r="1.5" fill="url(#sphereGradient)" filter="url(#glow)"/>
+  
+  <!-- MS Letters -->
+  <text x="100" y="115" font-family="Arial Black, sans-serif" font-size="55" font-weight="900" fill="url(#textGradient)" text-anchor="middle" filter="url(#glow)">MS</text>
+</svg>
