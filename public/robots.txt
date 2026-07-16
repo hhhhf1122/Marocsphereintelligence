@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://intellegence.marocsphere.com/sitemap.xml
+Sitemap: https://intelligence.marocsphere.com/sitemap.xml

@@ -1,22 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  xmlns:xhtml="http://www.w3.org/1999/xhtml">
 
   <url>
-    <loc>https://intellegence.marocsphere.com/</loc>
+    <loc>https://intelligence.marocsphere.com/</loc>
     <lastmod>2026-07-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
 
-    <xhtml:link rel="alternate" hreflang="fr" href="https://intellegence.marocsphere.com/?lang=fr" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://intellegence.marocsphere.com/?lang=en" />
-    <xhtml:link rel="alternate" hreflang="nl" href="https://intellegence.marocsphere.com/?lang=nl" />
-    <xhtml:link rel="alternate" hreflang="de" href="https://intellegence.marocsphere.com/?lang=de" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://intellegence.marocsphere.com/?lang=es" />
-    <xhtml:link rel="alternate" hreflang="pt" href="https://intellegence.marocsphere.com/?lang=pt" />
-    <xhtml:link rel="alternate" hreflang="zh" href="https://intellegence.marocsphere.com/?lang=zh" />
-    <xhtml:link rel="alternate" hreflang="yue" href="https://intellegence.marocsphere.com/?lang=yue" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://intellegence.marocsphere.com/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://intelligence.marocsphere.com/?lang=fr" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://intelligence.marocsphere.com/?lang=en" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://intelligence.marocsphere.com/?lang=nl" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://intelligence.marocsphere.com/?lang=de" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://intelligence.marocsphere.com/?lang=es" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://intelligence.marocsphere.com/?lang=pt" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://intelligence.marocsphere.com/?lang=zh" />
+    <xhtml:link rel="alternate" hreflang="yue" href="https://intelligence.marocsphere.com/?lang=yue" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://intelligence.marocsphere.com/" />
   </url>
 
 </urlset>
